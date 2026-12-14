@@ -20,4 +20,26 @@ Over-engineering slows you down; under-engineering burns your investigation. Sel
 
 Spin up a dedicated Linux guest (Ubuntu, Linux Mint, or a clean minimal build) inside VirtualBox, VMware, or Qubes, and lock down host-to-guest bridges before touching a single target:
 
-* **Disable Shared Clipboard & Drag-and-Drop:** Prevents accidental pasting of personal passwords or URLs into the guest—
+* **Disable Shared Clipboard & Drag-and-Drop:** Prevents accidental pasting of personal passwords or URLs into the guest—and blocks clipboard-hijacking scripts inside the VM.
+* **Disable Shared Folders by Default:** Do not mount your host filesystem directly. Transfer finished, sanitized notes out intentionally (or via a dedicated drop folder mounted only when offline).
+* **Snapshot Discipline:** Take a clean **"Gold Baseline"** snapshot right after updating the OS and configuring tools. Revert to the baseline between investigations so cookies, cache, and artifacts never cross-contaminate cases.
+* **No Personal Accounts:** Never log into your personal email, password manager, GitHub, or cloud storage inside a research VM.
+
+---
+
+## 3. Browser & Fingerprinting Hygiene
+
+A browser reveals far more than an IP address (screen resolution, system fonts, WebRTC local IPs, timezone, language headers, and installed extensions).
+
+* **Avoid the "Too Unique" Trap:** Installing 15 obscure anti-fingerprinting plugins often makes your browser *more* uniquely identifiable than a standard setup. Stick to a clean Firefox or Tor Browser profile with minimal, common privacy settings (`uBlock Origin`, strict tracking protection, WebRTC disabled).
+* **Align Timezone & Locale:** If your VPN exits in Frankfurt while your browser reports `en-US` and `America/New_York`, automated anti-bot systems and observant targets will flag the mismatch immediately.
+* **Separate Profiles per Case:** Keep distinct browser profiles (or Firefox Multi-Account Containers at a minimum) so tracking pixels and session tokens cannot bridge two unrelated targets.
+* **Pre-Flight Check:** Before every session, verify your exit IP, DNS resolver, and WebRTC state to confirm zero host leakage.
+
+---
+
+## 4. Network Routing Basics
+
+* **DNS Leaks:** Force DNS queries through your tunnel (VPN DNS or Tor `socks5h://`). Standard `socks5://` resolves DNS locally on your host ISP before tunneling the connection.
+* **Kill Switch:** Enable an OS-level firewall rule or VPN kill switch so dropped tunnels never fail open to your residential IP.
+* **Tor vs. VPN:** Commercial VPNs protect against casual IP attribution on clearnet sites that block Tor exit nodes. Tor provides stronger network-layer anonymity for hostile or `.onion` environments—just remember that Tor protects **transport**, not **behavior**. Logging into an identifiable account over Tor still burns you.
