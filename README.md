@@ -2,7 +2,7 @@
 
 **A methodology-first baseline for Open Source Intelligence—built to give newcomers a structured starting point and practitioners a disciplined operational reference.**
 
-**Ecosystem:** `osint-start-here` (Hub) | [Russian Dark-Web CTI](../ru-darkweb-cti) *(Flagship Specialization)*
+**Ecosystem:** `osint-start-here` (Hub) | [Russian Dark-Web CTI]([../ru-darkweb-cti](https://github.com/J-Messina-OSINT/ru-darkweb-cti)https://github.com/J-Messina-OSINT/ru-darkweb-cti) *(Flagship Specialization)*
 
 ---
 
@@ -44,7 +44,7 @@ Work through these modules in order. Do not skip operational security to jump st
 
 Once the fundamentals and lab isolation are second nature, branch into domain-specific repositories in this ecosystem:
 
-* **[Russian Dark-Web CTI](../ru-darkweb-cti)** *(Advanced)* — Russian-language threat landscape, forum vetting mechanics, Cyrillic slang/idiom tradecraft, containerized Tor/Telegram collection, local NLP, and STIX enrichment.
+* **[Russian Dark-Web CTI]([../ru-darkweb-cti](https://github.com/J-Messina-OSINT/ru-darkweb-cti))** *(Advanced)* — Russian-language threat landscape, forum vetting mechanics, Cyrillic slang/idiom tradecraft, containerized Tor/Telegram collection, local NLP, and STIX enrichment.
 * *Additional specializations (RF/SDR, Maritime, Infrastructure) will be linked here as they are published.*
 
 ---
