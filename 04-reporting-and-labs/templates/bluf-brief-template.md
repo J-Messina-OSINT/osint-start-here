@@ -3,32 +3,23 @@
 Use this template to convert raw collection into a decision-ready product. Strip out tool output, screenshots without context, and chronological "what I clicked" diaries—lead with the answer.
 
 ---
-
-```markdown
-# [TITLE: Concise, Actionable Subject Line]
-
 | Field | Value |
 | :--- | :--- |
 | **Report ID** | `OSINT-YYYY-MM-DD-001` |
 | **Date (UTC)** | `YYYY-MM-DDTHH:MM:SSZ` |
-| **Handling / TLP** | `TLP:CLEAR` / `TLP:GREEN` / `TLP:AMBER` |
+| **Handling (TLP 2.0)** | `TLP:CLEAR` / `TLP:GREEN` / `TLP:AMBER` / `TLP:AMBER+STRICT` / `TLP:RED` |
 | **Analyst** | `[Name / Handle]` |
 | **PIR / Scope** | `[State the exact intelligence question answered]` |
-| **Overall Confidence** | `[Low / Moderate / High]` |
+| **Evidentiary Scope** | `[Passive OSINT only / OSINT + Commercial Telemetry / etc.]` |
+| **Identity Confidence** | `[Low / Moderate / High]` |
+| **Sponsor / Direction** | `[N/A / Autonomous / Passive Tolerance / Orchestration / Delegation — Confidence]` |
+```markdown
 
 ---
 
 ## Bottom Line Up Front (BLUF)
 
 [Write 2–4 sentences maximum. State the core conclusion, who or what is involved, the impact or relevance to the decision-maker, and your overall confidence level. A busy executive should understand the entire assessment from this paragraph alone.]
-
----
-
-## Key Judgments
-
-* **Judgment 1:** We assess with **[High / Moderate / Low] confidence** that **[Entity/Actor]** is **[almost certainly / very likely / likely / unlikely]** `[specific assessment]`, based on `[primary corroborating sources]`.
-* **Judgment 2:** `[State second key takeaway clearly, separating observed fact from analytical inference.]`
-* **Judgment 3:** `[State impact, trajectory, or what would change your assessment.]`
 
 ---
 
