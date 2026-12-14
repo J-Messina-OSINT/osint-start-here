@@ -65,3 +65,36 @@ Use consistent phrasing rather than vague words like *"could"* or *"might"*:
 * **Unlikely:** 20–45%
 * **Very Unlikely:** 5–20%
 * **Remote:** 1–5%
+---
+
+## 5. Attribution Discipline & Auditing Public Reports
+
+When analyzing threat actors or reviewing third-party intelligence reports, separate **who executed an activity** from **who directed it**, and never treat different institutional genres as interchangeable.
+
+### The Two-Tier Attribution Rule
+Always assign two distinct assessments whenever sponsor or state linkage is in question:
+1. **Organizational Identity (Technical / Operational):** Confidence that specific infrastructure, accounts, or malware belong to a named group or individual.
+2. **Sponsor / State Direction (Strategic):** The assessed governance relationship, moving from lowest to highest evidentiary bar:
+   * **Autonomous / Criminal:** Independent operation with no verified state tie.
+   * **Passive Tolerance (Sanctioning):** Safe harbor or non-enforcement in exchange for domestic non-interference.
+   * **Orchestration:** Informal alignment, shared target lists, or material encouragement without direct command.
+   * **Delegation:** Direct tasking, funding, or operational command and control.
+
+### Indicator Composition Over Volume
+Accumulating massive volumes of tactical and financial OSINT (domains, malware hashes, wallet flows, even seized server logs) reliably proves **organizational identity**—not state command. Crossing from passive tolerance into **orchestration** or **delegation** requires corroborated operational or strategic indicators (such as direct handler links, APT infrastructure overlap, or synchronized geopolitical targeting).
+
+### Auditing Third-Party Sources by Genre & ETR
+Different institutions publish under different evidentiary mandates—do not equate them on a single confidence scale:
+
+| Document Genre | Governing Standard | Typical Blind Spot |
+| :--- | :--- | :--- |
+| **Intelligence Advisories** | Estimative confidence (e.g., ICD 203 / PHIA) | May rely on unexhibited classified corroboration |
+| **Criminal Indictments** | Statutory probable cause / courtroom admissibility | Intentionally omits state direction outside chargeable counts |
+| **Executive Sanctions** | Statutory designation authority | High state-linkage claims with lower public exhibit detail |
+| **Commercial CTI Reports** | Telemetry & public artifacts | Conservative on state ties unless overlap appears directly in telemetry |
+
+To audit any public attribution report quickly, calculate its **Evidentiary Transparency Ratio (ETR)**:
+
+> **ETR = (Linkage claims backed by verifiable public exhibits) ÷ (Total linkage claims asserted)**
+
+A low ETR does not mean a report is wrong—it signals that the conclusion rests on unshown (often classified or proprietary) evidence rather than open sources alone.
