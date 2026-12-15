@@ -2,7 +2,7 @@
 
 **A methodology-first baseline for Open Source Intelligence—built to give newcomers a structured starting point and practitioners a disciplined operational reference.**
 
-**Ecosystem:** `osint-start-here` (Hub) | [Russian Dark-Web CTI](https://github.com/J-Messina-OSINT/ru-darkweb-cti) *(Flagship Specialization)*
+**Ecosystem:** `osint-start-here` *(Foundations Hub)* | [Distributed RF OSINT](https://github.com/J-Messina-OSINT/distributed-rf-osint) | [Russian Dark-Web CTI](https://github.com/J-Messina-OSINT/ru-darkweb-cti)
 
 ---
 
