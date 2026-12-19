@@ -43,10 +43,12 @@ Work through these modules in order. Do not skip operational security to jump st
 
 ## Moving Beyond the Basics (Specializations)
 
-Once the fundamentals and lab isolation are second nature, branch into domain-specific repositories in this ecosystem:
+Once the fundamentals and lab isolation become second nature, branch into the domain-specific spokes in this ecosystem:
 
-* **[Russian Dark-Web CTI](https://github.com/J-Messina-OSINT/ru-darkweb-cti)** *(Advanced)* — Russian-language threat landscape, forum vetting mechanics, Cyrillic slang/idiom tradecraft, containerized Tor/Telegram collection, local NLP, and STIX enrichment.
-* *Additional specializations (RF/SDR, Maritime, Infrastructure) will be linked here as they are published.*
+* **[Python Automation for OSINT](https://github.com/J-Messina-OSINT/osint-python-automation):** OPSEC-safe HTTP/Tor networking, automated `SHA-256` chain-of-custody manifests, IOC extraction and defanging, passive Certificate Transparency parsing, and automated BLUF briefs.
+* **[Slavic Languages for OSINT](https://github.com/J-Messina-OSINT/slavic-osint-start-here):** East, West, and South Slavic tradecraft (`RU/UK/PL/CS/BG/SR`), including Cyrillic/Latin script matrices, transliteration pivots, official corporate registries, and name-variant expansion.
+* **[Distributed RF OSINT](https://github.com/J-Messina-OSINT/distributed-rf-osint):** Passive USB SDR collection paired with AllStarLink v3 (`ASL3`), Tailscale WireGuard mesh networking, and Starlink across stationary and mobile edge nodes.
+* **[Russian Dark-Web CTI](https://github.com/J-Messina-OSINT/ru-darkweb-cti)** *(Private, Pre-Submission)*: Russian cyber-proxy attribution framework (2020–2025 dataset and rubric), Cyrillic OPSEC/HUMINT tradecraft, containerized Tor/Telegram collectors, local Ollama triage, and STIX 2.1 export.
 
 ---
 
