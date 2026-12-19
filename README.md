@@ -4,8 +4,9 @@
 
 **Ecosystem:** `osint-start-here` *(Foundations Hub)* | [Python Automation](https://github.com/J-Messina-OSINT/osint-python-automation) *(Automation Spoke)* | [Slavic OSINT](https://github.com/J-Messina-OSINT/slavic-osint-start-here) *(Language Spoke)* | [Distributed RF OSINT](https://github.com/J-Messina-OSINT/distributed-rf-osint) *(RF/SDR Spoke)* | [Russian Dark-Web CTI](https://github.com/J-Messina-OSINT/ru-darkweb-cti) *(CTI Flagship)*
 
----
+**Companion Essay:** Read [Why Most OSINT Fails Before the First Search](https://jmessinaosint.substack.com/p/why-most-osint-fails-before-the-first) on **[Signal & Source](https://jmessinaosint.substack.com/)**.
 
+---
 ## Why This Exists
 
 Most beginner OSINT repositories are giant link dumps of tools that break, paywall, or disappear within a year. Tools are temporary; tradecraft is durable.
