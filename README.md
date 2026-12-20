@@ -1,6 +1,6 @@
 # Start Here: OSINT
 
-**A methodology-first baseline for Open Source Intelligence—built to give newcomers a structured starting point and practitioners a disciplined operational reference.**
+**A methodology-first baseline for Open Source Intelligence, built to give newcomers a structured starting point and practitioners a disciplined operational reference.**
 
 **Ecosystem:** `osint-start-here` *(Foundations Hub)* | [Python Automation](https://github.com/J-Messina-OSINT/osint-python-automation) *(Automation Spoke)* | [Slavic OSINT](https://github.com/J-Messina-OSINT/slavic-osint-start-here) *(Language Spoke)* | [Distributed RF OSINT](https://github.com/J-Messina-OSINT/distributed-rf-osint) *(RF/SDR Spoke)* | [Russian Dark-Web CTI](https://github.com/J-Messina-OSINT/ru-darkweb-cti) *(CTI Flagship)*
 

@@ -1,6 +1,6 @@
 # Plug-and-Play Search & Dorking Playbook
 
-Replace bracketed placeholders (`[target]`, `[domain.example]`, `[handle]`) with your actual selectors. Run queries across **Google, Bing, and Yandex**—each indexes different files and de-indexes different pages.
+Replace bracketed placeholders (`[target]`, `[domain.example]`, `[handle]`) with your actual selectors. Run queries across **Google, Bing, and Yandex**; each indexes different files and de-indexes different pages.
 
 > **Passive Boundary:** Discovering an indexed file via a search engine is passive observation. Exploiting an exposed portal, logging in with found credentials, or downloading private customer dumps crosses out of legal OSINT.
 
@@ -68,5 +68,6 @@ When a query returns a hit, follow this four-step capture discipline:
 2. **Capture Locally First:** Save a full-page PDF/SingleFile HTML or download the raw public PDF into a read-only `raw/` directory before clicking deeper.
 3. **Log UTC & Hash Immediately:** Record the exact URL, ISO-8601 UTC timestamp, and SHA-256 hash:
    * **PowerShell:** `Get-FileHash .\raw\artifact.pdf -Algorithm SHA256`
-   * **Linux/macOS:** `sha256sum raw/artifact.pdf`
+   * **Linux:** `sha256sum raw/artifact.pdf`
+   * **macOS:** `shasum -a 256 raw/artifact.pdf`
 4. **Corroborate Before Attributing:** Never link two assets off a single search hit. Require at least two independent corroborating signals (e.g., matching handle + shared domain/avatar/timezone signature).

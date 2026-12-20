@@ -18,13 +18,13 @@ Your organization's procurement team received an unsolicited logistics quote fro
 
 Review the four sanitized passive artifacts below as if you just captured them inside your isolated VM.
 
-### Artifact A — Public Website Snapshot (Captured `2026-11-10T14:05:00Z`)
-* Homepage headline: *"Meridian Freight Partners — Trusted Global Maritime Logistics Since 2011."*
+### Artifact A: Public Website Snapshot (Captured `2026-11-10T14:05:00Z`)
+* Homepage headline: *"Meridian Freight Partners: Trusted Global Maritime Logistics Since 2011."*
 * Contact email: `dispatch@meridian-freight.example`
 * Listed headquarters: `440 Harbor Blvd, Suite 900, Savannah, GA`
 * Footer copyright: `© 2011–2026 Meridian Freight Partners LLC`
 
-### Artifact B — Passive RDAP / DNS & Certificate Transparency Log (`2026-11-10T14:12:00Z`)
+### Artifact B: Passive RDAP / DNS & Certificate Transparency Log (`2026-11-10T14:12:00Z`)
 ```text
 Domain:        meridian-freight.example
 Created:       2026-10-28T03:41:19Z
@@ -37,12 +37,12 @@ CT Log History:
 Wayback Machine: 0 historical captures prior to 2026-11-01
 ```
 
-### Artifact C — Business Registry & Address Check (`2026-11-10T14:20:00Z`)
+### Artifact C: Business Registry & Address Check (`2026-11-10T14:20:00Z`)
 * State corporate registry search for `"Meridian Freight Partners LLC"` in Georgia: **0 active or historical filings.**
 * Reverse address search on `440 Harbor Blvd, Suite 900, Savannah, GA`: Address maps to a **commercial virtual mailbox / registered-agent office** shared by 40+ unrelated LLCs.
 * Reverse image search on the "CEO headshot" (`ceo_portrait.jpg`) hosted on the About page: Exact image appears on a public stock-photography site uploaded in 2019 under the caption *"Smiling businessman in suit at port."*
 
-### Artifact D — Anonymous Forum Mention (`2026-11-10T14:28:00Z`)
+### Artifact D: Anonymous Forum Mention (`2026-11-10T14:28:00Z`)
 * A single newly created account (`freightwatch99`, registered 2 days ago) posted on a public shipping forum: *"Avoid Meridian Freight, total scam, they stole $40k from my cousin last week."* No invoice, proof, or corroborating replies attached.
 
 ---
@@ -62,10 +62,10 @@ Work through these four steps before opening the answer key:
 <summary><strong>Click to Reveal Walkthrough & Answer Key</strong></summary>
 
 ### 1. Admiralty Grading (Reference Solution)
-* **Artifact A (Website Claims):** `E5` or `F5` — Self-reported claims by an unvetted entity directly contradicted by official technical and corporate records.
-* **Artifact B (RDAP / CT Logs / Wayback):** `A1` or `B1` — Authoritative technical registries independently corroborating a 13-day-old domain footprint with zero prior archive history.
-* **Artifact C (State Registry & Stock Photo Match):** `A1` — Authoritative public corporate database and verifiable visual provenance match.
-* **Artifact D (Anonymous Forum Post):** `F6` — Brand-new, unverified anonymous account with zero supporting evidence. Do **not** cite this as proof of fraud; at most note it as uncorroborated open-source chatter.
+* **Artifact A (Website Claims):** `E5` or `F5`: Self-reported claims by an unvetted entity directly contradicted by official technical and corporate records.
+* **Artifact B (RDAP / CT Logs / Wayback):** `A1` or `B1`: Authoritative technical registries independently corroborating a 13-day-old domain footprint with zero prior archive history.
+* **Artifact C (State Registry & Stock Photo Match):** `A1`: Authoritative public corporate database and verifiable visual provenance match.
+* **Artifact D (Anonymous Forum Post):** `F6`: Brand-new, unverified anonymous account with zero supporting evidence. Do **not** cite this as proof of fraud; at most note it as uncorroborated open-source chatter.
 
 ### 2. Diagnostic Signals vs. Traps
 * **High-Diagnostic Contradictions:**

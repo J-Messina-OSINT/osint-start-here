@@ -23,7 +23,7 @@ When attribution, intent, or identity is uncertain:
 1. List all plausible hypotheses (including the null hypothesis: *"These two entities are unrelated"*).
 2. List all significant evidence and absences of evidence.
 3. Score each piece of evidence against every hypothesis (`Consistent`, `Inconsistent`, `Neutral`).
-4. **Focus on disconfirming evidence.** The strongest hypothesis is not the one with the most supporting clues—it is the one with the fewest hard contradictions.
+4. **Focus on disconfirming evidence.** The strongest hypothesis is not the one with the most supporting clues; it is the one with the fewest hard contradictions.
 
 ### Devil's Advocacy
 Assign yourself (or a peer) five minutes to argue the exact opposite of your conclusion using the same dataset. Any gap that emerges goes straight into your report's caveats.
@@ -36,12 +36,12 @@ Grade the **source** and the **information** independently. A reliable source ca
 
 | Source Reliability | Information Credibility |
 | :--- | :--- |
-| **A** — Completely reliable | **1** — Confirmed by other independent sources |
-| **B** — Usually reliable | **2** — Probably true |
-| **C** — Fairly reliable | **3** — Possibly true |
-| **D** — Not usually reliable | **4** — Doubtful |
-| **E** — Unreliable | **5** — Improbable |
-| **F** — Reliability cannot be judged | **6** — Truth cannot be judged |
+| **A:** Completely reliable | **1:** Confirmed by other independent sources |
+| **B:** Usually reliable | **2:** Probably true |
+| **C:** Fairly reliable | **3:** Possibly true |
+| **D:** Not usually reliable | **4:** Doubtful |
+| **E:** Unreliable | **5:** Improbable |
+| **F:** Reliability cannot be judged | **6:** Truth cannot be judged |
 
 *Example:* A first-time anonymous Telegram post corroborated by independent satellite imagery and corporate registry filings might be logged as **F1** (source unproven, fact independently confirmed).
 
@@ -81,10 +81,10 @@ Always assign two distinct assessments whenever sponsor or state linkage is in q
    * **Delegation:** Direct tasking, funding, or operational command and control.
 
 ### Indicator Composition Over Volume
-Accumulating massive volumes of tactical and financial OSINT (domains, malware hashes, wallet flows, even seized server logs) reliably proves **organizational identity**—not state command. Crossing from passive tolerance into **orchestration** or **delegation** requires corroborated operational or strategic indicators (such as direct handler links, APT infrastructure overlap, or synchronized geopolitical targeting).
+Accumulating massive volumes of tactical and financial OSINT (domains, malware hashes, wallet flows, even seized server logs) reliably proves **organizational identity**, not state command. Crossing from passive tolerance into **orchestration** or **delegation** requires corroborated operational or strategic indicators (such as direct handler links, APT infrastructure overlap, or synchronized geopolitical targeting).
 
 ### Auditing Third-Party Sources by Genre & ETR
-Different institutions publish under different evidentiary mandates—do not equate them on a single confidence scale:
+Different institutions publish under different evidentiary mandates; do not equate them on a single confidence scale:
 
 | Document Genre | Governing Standard | Typical Blind Spot |
 | :--- | :--- | :--- |
@@ -97,4 +97,4 @@ To audit any public attribution report quickly, calculate its **Evidentiary Tran
 
 > **ETR = (Linkage claims backed by verifiable public exhibits) ÷ (Total linkage claims asserted)**
 
-A low ETR does not mean a report is wrong—it signals that the conclusion rests on unshown (often classified or proprietary) evidence rather than open sources alone.
+A low ETR does not mean a report is wrong; it signals that the conclusion rests on unshown (often classified or proprietary) evidence rather than open sources alone.

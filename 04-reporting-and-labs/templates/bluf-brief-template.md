@@ -1,6 +1,6 @@
 # Intelligence Brief Template (BLUF)
 
-Use this template to convert raw collection into a decision-ready product. Strip out tool output, screenshots without context, and chronological "what I clicked" diaries—lead with the answer.
+Use this template to convert raw collection into a decision-ready product. Strip out tool output, screenshots without context, and chronological "what I clicked" diaries; lead with the answer.
 
 ---
 | Field | Value |
@@ -12,7 +12,7 @@ Use this template to convert raw collection into a decision-ready product. Strip
 | **PIR / Scope** | `[State the exact intelligence question answered]` |
 | **Evidentiary Scope** | `[Passive OSINT only / OSINT + Commercial Telemetry / etc.]` |
 | **Identity Confidence** | `[Low / Moderate / High]` |
-| **Sponsor / Direction** | `[N/A / Autonomous / Passive Tolerance / Orchestration / Delegation — Confidence]` |
+| **Sponsor / Direction** | `[N/A / Autonomous / Passive Tolerance / Orchestration / Delegation | Confidence]` |
 
 ---
 
@@ -24,11 +24,11 @@ Use this template to convert raw collection into a decision-ready product. Strip
 
 ## Evidence & Analytical Summary
 
-### 1. [Theme / Pivot Area — e.g., Infrastructure Overlap]
+### 1. [Theme / Pivot Area: e.g., Infrastructure Overlap]
 * **Observation:** `[State strictly what was observed, with UTC dates and source IDs like (SRC-01).]`
 * **Assessment:** `[Explain why this matters and how it connects to the PIR.]`
 
-### 2. [Theme / Pivot Area — e.g., Actor / Network Activity]
+### 2. [Theme / Pivot Area: e.g., Actor / Network Activity]
 * **Observation:** `[Factual finding (SRC-02, SRC-03).]`
 * **Assessment:** `[Context and significance.]`
 

@@ -32,7 +32,7 @@ Violating a platform's Terms of Service (such as scraping or operating a researc
 
 ## 3. Evidence Preservation & Chain of Custody
 
-Open-source content vanishes quickly—posts get deleted, domains drop, and pages are silently edited. Preserve artifacts cleanly at the moment of collection:
+Open-source content vanishes quickly: posts get deleted, domains drop, and pages are silently edited. Preserve artifacts cleanly at the moment of collection:
 
 1. **Standardize Time in UTC:** Record all collection timestamps in ISO-8601 UTC format (`YYYY-MM-DDTHH:MM:SSZ`) to prevent timezone errors during cross-source timeline reconstruction.
 2. **Archive Before Analyzing:** Capture both a local copy (full-page capture/MHTML/PDF + raw media) and, where OPSEC permits, a third-party timestamped archive (e.g., Wayback Machine or archive.today). *Do not submit sensitive target URLs to public archivers if doing so tips off the target.*

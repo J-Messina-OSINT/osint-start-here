@@ -1,6 +1,6 @@
 # The Intelligence Cycle in OSINT
 
-Open Source Intelligence is not Google searching—it is the disciplined conversion of publicly available information into verified, decision-ready intelligence. Without a structured cycle, investigations turn into unfocused rabbit holes.
+Open Source Intelligence is not Google searching; it is the disciplined conversion of publicly available information into verified, decision-ready intelligence. Without a structured cycle, investigations turn into unfocused rabbit holes.
 
 ---
 

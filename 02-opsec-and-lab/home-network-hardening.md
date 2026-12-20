@@ -11,7 +11,7 @@ VM isolation protects your host OS, but your home router is the perimeter every 
 * **Disable High-Risk Services:**
   * Turn **OFF WPS** (Wi-Fi Protected Setup).
   * Turn **OFF UPnP** (Universal Plug and Play) so compromised devices cannot silently open inbound ports.
-  * Turn **OFF Remote WAN Administration**—router management should only be reachable from your local LAN.
+  * Turn **OFF Remote WAN Administration**; router management should only be reachable from your local LAN.
 * **Wi-Fi Encryption:** Enforce **WPA3-Personal** (or WPA2-AES / CCMP minimum). Disable legacy WEP, WPA/TKIP, and open guest access.
 
 ---

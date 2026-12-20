@@ -7,7 +7,7 @@ Before trying to pinpoint *where* a photo or video was captured, verify *whether
 ## 1. Step One: Provenance & Reverse Image Search
 
 1. **Extract Keyframes:** For videos, pull 3–5 clear, unblurred frames showing distinct landmarks, vehicles, or signage.
-2. **Search Across Multiple Engines:** Run the full frame—and tight crops of unique objects—through **Google Lens**, **Yandex Images**, **Bing Visual Search**, and **TinEye**.
+2. **Search Across Multiple Engines:** Run the full frame (and tight crops of unique objects) through **Google Lens**, **Yandex Images**, **Bing Visual Search**, and **TinEye**.
 3. **Find the Earliest Appearance:** Sort or filter by date to locate the original upload. If the footage appeared online two years ago in a different country, the claim is debunked before geolocation even starts.
 4. **Check Metadata & Provenance:** Inspect raw files for EXIF data (camera model, timestamps, GPS) and **C2PA Content Credentials**. Note that most social media platforms strip EXIF on upload, while raw file transfers (e.g., Telegram "Send as File" or email attachments) often preserve it.
 

@@ -1,6 +1,6 @@
 # Local AI & LLM Operational Security
 
-Large Language Models are force multipliers for OSINT—especially for translating foreign-language posts, writing parsers, normalizing messy logs, and summarizing long threads. They are also one of the fastest ways to leak an active investigation.
+Large Language Models are force multipliers for OSINT, especially for translating foreign-language posts, writing parsers, normalizing messy logs, and summarizing long threads. They are also one of the fastest ways to leak an active investigation.
 
 ---
 
@@ -8,7 +8,7 @@ Large Language Models are force multipliers for OSINT—especially for translati
 
 When you paste raw investigative data into a consumer cloud AI interface, you lose custody of that data:
 
-* **Retention & Review:** Prompts may be logged, cached, used for model training, or flagged for human trust-and-safety review—especially when analyzing extremist, cybercrime, or threat-actor material.
+* **Retention & Review:** Prompts may be logged, cached, used for model training, or flagged for human trust-and-safety review, especially when analyzing extremist, cybercrime, or threat-actor material.
 * **Operational Leakage:** Querying specific usernames, unpublished IOCs, or target names creates an external record linking your account and IP to an active investigation.
 * **PII & Legal Exposure:** Uploading unredacted personal data, breach excerpts, or client details to third-party servers can violate privacy laws (GDPR/CCPA), NDAs, and chain-of-custody standards.
 
@@ -43,6 +43,6 @@ Modern quantized models run smoothly on consumer GPUs (8–16 GB VRAM) or CPU-on
 
 Never treat an LLM output as verified intelligence.
 
-* **LLMs Are Processors, Not Search Engines:** Use AI to translate, cluster, or reformat **evidence you already collected**—never ask it to recall WHOIS history, confirm an identity, or supply citations from memory.
+* **LLMs Are Processors, Not Search Engines:** Use AI to translate, cluster, or reformat **evidence you already collected**; never ask it to recall WHOIS history, confirm an identity, or supply citations from memory.
 * **Hallucination Risk:** Models routinely invent plausible-looking URLs, dates, translations, and technical facts when text is ambiguous.
 * **Verify Against Raw Captures:** Every translated quote, extracted indicator, or summary that enters a finished brief must be checked line-by-line against your preserved original artifact (`raw/`).

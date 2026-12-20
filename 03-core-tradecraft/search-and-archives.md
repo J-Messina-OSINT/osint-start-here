@@ -1,6 +1,6 @@
 # Advanced Search & Web Archives
 
-Effective OSINT starts with precision querying, not clicking through ten pages of noise. Different search engines maintain different indexes, censorship filters, and crawling cadences—relying on Google alone guarantees blind spots.
+Effective OSINT starts with precision querying, not clicking through ten pages of noise. Different search engines maintain different indexes, censorship filters, and crawling cadences; relying on Google alone guarantees blind spots.
 
 ---
 
@@ -31,9 +31,9 @@ Stack operators to narrow results down to exact artifacts rather than broad keyw
 | `before:` / `after:` | Filter by approximate publish date (Google) | `"target name" after:2024-01-01 before:2025-01-01` |
 
 ### Practical Query Patterns
-* **Document Discovery:** `site:targetdomain.com (filetype:pdf OR filetype:docx OR filetype:xlsx)` — uncovers internal org charts, metadata-rich PDFs, and forgotten slide decks.
-* **Subdomain Enumeration (Passive):** `site:targetdomain.com -www` — strips the main site to expose staging, mail, or partner portals.
-* **Cross-Site Alias Hunt:** `"unique_username" -site:twitter.com -site:instagram.com` — strips noisy platforms to surface forums, pastes, and code repos.
+* **Document Discovery:** `site:example.com (filetype:pdf OR filetype:docx OR filetype:xlsx)`: uncovers internal org charts, metadata-rich PDFs, and forgotten slide decks.
+* **Subdomain Enumeration (Passive):** `site:example.com -site:www.example.com`: strips the main site to expose staging, mail, or partner portals.
+* **Cross-Site Alias Hunt:** `"unique_username" -site:twitter.com -site:instagram.com`: strips noisy platforms to surface forums, pastes, and code repos.
 
 ---
 

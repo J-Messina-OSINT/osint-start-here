@@ -1,6 +1,6 @@
 # SOCMINT & Messaging Ecosystems
 
-Social Media Intelligence (SOCMINT) and messaging platforms provide high-velocity human intelligence—but they also introduce the highest risk of platform detection, disinformation, and analyst exposure.
+Social Media Intelligence (SOCMINT) and messaging platforms provide high-velocity human intelligence, but they also introduce the highest risk of platform detection, disinformation, and analyst exposure.
 
 ---
 
@@ -17,7 +17,7 @@ Do not stop at reading posts. Extract value across four dimensions:
 
 ## 2. Platform Friction & Passive Hygiene
 
-* **Notification Traps:** Platforms like LinkedIn, TikTok, and certain story viewers notify users when an account views their profile. Never inspect targets while logged into a personal account—and verify privacy/anonymous-viewing settings before using a research persona.
+* **Notification Traps:** Platforms like LinkedIn, TikTok, and certain story viewers notify users when an account views their profile. Never inspect targets while logged into a personal account, and verify privacy/anonymous-viewing settings before using a research persona.
 * **Ephemeral Content:** Stories, statuses, and edited posts disappear within hours. Capture full context (username, UTC timestamp, caption, and raw media) immediately rather than bookmarking links.
 * **Algorithmic Contamination:** Interacting with or lingering on target content trains recommendation engines and can trigger "People You May Know" cross-suggestions if your persona or device is not properly compartmentalized.
 
@@ -35,7 +35,7 @@ Modern threat actors, conflict observers, and gray-zone communities rely heavily
 
 ### Discord & Niche Forums
 * Document **invite codes**, **server IDs**, **user IDs**, and **role hierarchies**.
-* Preserve thread URLs and message IDs alongside raw exports—users frequently delete accounts or scrub chat history after an incident, leaving only quoted replies behind.
+* Preserve thread URLs and message IDs alongside raw exports; users frequently delete accounts or scrub chat history after an incident, leaving only quoted replies behind.
 
 ---
 

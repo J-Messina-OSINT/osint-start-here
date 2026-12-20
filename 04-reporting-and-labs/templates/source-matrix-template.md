@@ -25,7 +25,7 @@ Use this table whenever attribution or intent is contested. Score each artifact 
 | `SRC-01` | `[Fact observed]` | `+` | `-` | `-` | High |
 | `SRC-02` | `[Fact observed]` | `+` | `+` | `0` | Low |
 | `SRC-03` | `[Contradictory fact or gap]` | `-` | `+` | `+` | High |
-| **Contradiction Count (`-`)** | *Total hard inconsistencies* | **1** | **1** | **1** | — |
+| **Contradiction Count (`-`)** | *Total hard inconsistencies* | **1** | **1** | **1** | N/A |
 
 ### Analytical Notes
 * **Most Diagnostic Evidence:** `[List the 1–2 artifacts that actually separate H1 from H2.]`

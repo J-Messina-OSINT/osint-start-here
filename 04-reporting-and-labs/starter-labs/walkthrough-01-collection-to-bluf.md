@@ -8,7 +8,7 @@ This annotated walkthrough demonstrates **what to look for**, **how to pivot and
 
 * **PIR:** Identify the technical footprint, operational ownership signals, and credibility of `vanguard-maritime.example` ahead of a vendor review.
 * **Scope:** Strictly passive OSINT (search engines, CT logs, RDAP, archives, public PDFs). Zero active scanning or direct contact.
-* **Stop Condition:** Confirm corporate registration, domain age, and executive provenance—or identify hard contradictions.
+* **Stop Condition:** Confirm corporate registration, domain age, and executive provenance, or identify hard contradictions.
 
 ---
 
@@ -16,7 +16,7 @@ This annotated walkthrough demonstrates **what to look for**, **how to pivot and
 
 | # | Query / Lookup | Observed Result | Why It Matters (Analyst Note) |
 | :---: | :--- | :--- | :--- |
-| 1 | `site:vanguard-maritime.example filetype:pdf` | Found `capabilities_2026.pdf` | Always inspect public PDFs—they frequently retain author names and internal paths. |
+| 1 | `site:vanguard-maritime.example filetype:pdf` | Found `capabilities_2026.pdf` | Always inspect public PDFs; they frequently retain author names and internal paths. |
 | 2 | `exiftool raw/capabilities_2026.pdf` | `Author: d_koval`, `Creator: LibreOffice`, `Date: 2026-10-19+03:00` | **High-value pivot:** New handle (`d_koval`) plus a `UTC+3` creation offset despite the site claiming headquarters in Houston, TX (`UTC-5`). |
 | 3 | `crt.sh` query for `%.vanguard-maritime.example` | First cert issued `2026-10-18`; SAN lists `portal.vanguard-maritime.example` | Domain infrastructure is under 60 days old; secondary `portal.` subdomain warrants passive review. |
 | 4 | `"d_koval" (site:github.com OR site:t.me)` | Public GitHub repo owned by `d_koval` with `.patch` commit email `dkoval.ops@mail.example` | **Corroborating selector:** Same handle linked to web-template scripts matching the layout of `vanguard-maritime.example`. |
