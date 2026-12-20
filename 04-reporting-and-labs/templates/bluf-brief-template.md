@@ -13,7 +13,6 @@ Use this template to convert raw collection into a decision-ready product. Strip
 | **Evidentiary Scope** | `[Passive OSINT only / OSINT + Commercial Telemetry / etc.]` |
 | **Identity Confidence** | `[Low / Moderate / High]` |
 | **Sponsor / Direction** | `[N/A / Autonomous / Passive Tolerance / Orchestration / Delegation — Confidence]` |
-```markdown
 
 ---
 
@@ -38,4 +37,23 @@ Use this template to convert raw collection into a decision-ready product. Strip
 ## Key Assumptions & Information Gaps
 
 * **Key Assumption:** `[List any unverified premise that, if proven false, would materially alter the BLUF.]`
-* **Collection Gap:** `[State what could not be verified passively and why (e.g., privacy-redacted records, deleted channel
+* **Collection Gap:** `[State what could not be verified passively and why (e.g., privacy-redacted records, deleted channel, or geoblocked registry).]`
+* **What Would Change Our Mind:** `[Define the specific new evidence or authoritative contradiction that would alter or overturn the BLUF judgment.]`
+
+---
+
+## Recommended Actions
+
+1. `[Actionable decision or next passive collection step tied directly to the PIR.]`
+2. `[Verification check or risk mitigation step before operational action.]`
+
+---
+
+## Sources & Evidence Appendix
+
+| Source ID | Captured (UTC) | Source / Platform | SHA-256 Prefix | Admiralty Grade |
+| :--- | :--- | :--- | :--- | :---: |
+| `SRC-01` | `YYYY-MM-DDTHH:MM:SSZ` | `[Authoritative registry / CT log / archived page]` | `[12-char hash]` | `A1` |
+| `SRC-02` | `YYYY-MM-DDTHH:MM:SSZ` | `[Corroborating public source]` | `[12-char hash]` | `B2` |
+
+*Defang all malicious or unverified indicators (`hxxps://`, `[.]`, `[@]`) before sharing this brief.*

@@ -12,6 +12,7 @@ Thumbs.db
 *.cookies
 *.pcap
 scratch/
+raw/
 raw_data/
 exports/
 
